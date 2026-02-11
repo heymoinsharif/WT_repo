@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Service History</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(to right, #cfd9df, #e2ebf0);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background: white;
+            padding: 30px 40px;
+            width: 600px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background: #1e3a8a;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f6fc;
+        }
+
+        tr:hover {
+            background: #e0e7ff;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Vehicle Service History</h2>
+
+    <table>
+        <tr>
+            <th>Vehicle No</th>
+            <th>Customer</th>
+            <th>Service Date</th>
+            <th>Service Type</th>
+        </tr>
+        <tr>
+            <td>HR20AB5628</td>
+            <td>Bihari</td>
+            <td>12-01-2026</td>
+            <td>Oil Change</td>
+        </tr>
+    </table>
+
+    <a href="index.html">⬅ Back to Dashboard</a>
+</div>
+
+</body>
+</html>
