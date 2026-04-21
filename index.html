@@ -1,105 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Vehicle Service Center</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f2f6fc;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>WT Experiments – Moin Sharif</title>
 
-        header {
-            background: #1e3a8a;
-            color: white;
-            padding: 20px;
-            position: relative;
-            text-align: center;
-        }
-
-        /* Logo Image */
-        .logo {
-            position: absolute;
-            left: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            height: 100px;
-            width: 100px;
-            border-radius: 20px;
-        }
-
-        header h1 {
-            margin: 0;
-        }
-
-        header p {
-            margin: 8px 0 15px;
-        }
-
-        .header-btn {
-            display: inline-block;
-            padding: 10px 18px;
-            background: white;
-            color: #1e3a8a;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 14px;
-            transition: 0.3s;
-        }
-
-        .header-btn:hover {
-            background: #e0e7ff;
-            transform: scale(1.05);
-        }
-
-        .container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            padding: 40px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            text-align: center;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: scale(1.05);
-        }
-
-        .card a {
-            text-decoration: none;
-            color: #1e3a8a;
-            font-size: 18px;
-            font-weight: bold;
-        }
-    </style>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --accent:#22c55e; --text:#e5e7eb; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text); }
+    nav { position:sticky; top:0; background:#020617; padding:10px; display:flex; flex-wrap:wrap; gap:8px; z-index:10; }
+    nav a { color:#cbd5f5; padding:8px 10px; border-radius:8px; text-decoration:none; cursor:pointer; }
+    nav a:hover { background:#1f2937; }
+    .container { padding:18px; }
+    .page { display:none; background:var(--card); padding:18px; border-radius:14px; box-shadow:0 10px 25px rgba(0,0,0,.25); }
+    .active { display:block; }
+    h1 { margin-top:0; }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <!-- Added Image Logo -->
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiIWtZ5bzAXZkwG-_DF22uhuf62nV7Uu18Cw&s" class="logo">
-
-    <h1>Vehicle Service Center Management</h1>
-    <p>Dashboard</p>
-</header>
+<nav>
+  <a onclick="showPage('home')">Home</a>
+  <a onclick="showPage('ecommerce')">E-Commerce</a>
+  <a onclick="showPage('registration')">Registration</a>
+  <a onclick="showPage('timetable')">Time Table</a>
+  <a onclick="showPage('addcustomer')">Add Customer</a>
+  <a onclick="showPage('addvehicle')">Add Vehicle</a>
+  <a onclick="showPage('billing')">Billing</a>
+  <a onclick="showPage('contact')">Contact</a>
+  <a onclick="showPage('servicebooking')">Service Booking</a>
+  <a onclick="showPage('servicehistory')">Service History</a>
+  <a onclick="showPage('table')">Table</a>
+  <a onclick="showPage('program1')">Program 01</a>
+  <a onclick="showPage('program5')">Program 05</a>
+</nav>
 
 <div class="container">
-    <div class="card"><a href="add_customer.html">Add Customer</a></div>
-    <div class="card"><a href="add_vehicle.html">Add Vehicle</a></div>
-    <div class="card"><a href="service_booking.html">Service Booking</a></div>
-    <div class="card"><a href="billing.html">Billing</a></div>
-    <div class="card"><a href="service_history.html">Service History</a></div>
-    <div class="card"><a href="contact.html">Contact Us</a></div>
+
+  <div id="home" class="page active">
+    <h1>Welcome</h1>
+    <p>Select any experiment from the menu.</p>
+  </div>
+
+  <div id="ecommerce" class="page">
+    <!-- 🔽 PASTE body of E-Commerce.html -->
+  </div>
+
+  <div id="registration" class="page">
+    <!-- 🔽 PASTE body of Registration form ex.html -->
+  </div>
+
+  <div id="timetable" class="page">
+    <!-- 🔽 PASTE body of Time table.html -->
+  </div>
+
+  <div id="addcustomer" class="page">
+    <!-- 🔽 PASTE body of add_customer.html -->
+  </div>
+
+  <div id="addvehicle" class="page">
+    <!-- 🔽 PASTE body of add_vehicle.html -->
+  </div>
+
+  <div id="billing" class="page">
+    <!-- 🔽 PASTE body of billing.html -->
+  </div>
+
+  <div id="contact" class="page">
+    <!-- 🔽 PASTE body of contact.html -->
+  </div>
+
+  <div id="servicebooking" class="page">
+    <!-- 🔽 PASTE body of service_booking.html -->
+  </div>
+
+  <div id="servicehistory" class="page">
+    <!-- 🔽 PASTE body of service_history.html -->
+  </div>
+
+  <div id="table" class="page">
+    <!-- 🔽 PASTE body of table.html -->
+  </div>
+
+  <div id="program1" class="page">
+    <!-- 🔽 PASTE body of program01.html -->
+  </div>
+
+  <div id="program5" class="page">
+    <!-- 🔽 PASTE body of program 05.html -->
+  </div>
+
 </div>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+</script>
 
 </body>
 </html>
