@@ -1,21 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-  <title>WT Experiments – Moin Sharif</title>
+  <title>WT Experiments</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
-    :root { --bg:#0f172a; --card:#111827; --accent:#22c55e; --text:#e5e7eb; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text); }
-    nav { position:sticky; top:0; background:#020617; padding:10px; display:flex; flex-wrap:wrap; gap:8px; z-index:10; }
-    nav a { color:#cbd5f5; padding:8px 10px; border-radius:8px; text-decoration:none; cursor:pointer; }
-    nav a:hover { background:#1f2937; }
-    .container { padding:18px; }
-    .page { display:none; background:var(--card); padding:18px; border-radius:14px; box-shadow:0 10px 25px rgba(0,0,0,.25); }
+    body { font-family: Arial; margin:0; background:#0f172a; color:white; }
+    nav { background:#020617; padding:10px; display:flex; flex-wrap:wrap; }
+    nav a { color:white; margin:8px; cursor:pointer; text-decoration:none; }
+    .page { display:none; padding:20px; }
     .active { display:block; }
-    h1 { margin-top:0; }
+    table, th, td { border:1px solid white; border-collapse:collapse; padding:8px; }
+    input, select, button { margin:5px; padding:5px; }
   </style>
 </head>
 
@@ -37,68 +33,118 @@
   <a onclick="showPage('program5')">Program 05</a>
 </nav>
 
-<div class="container">
+<!-- HOME -->
+<div id="home" class="page active">
+  <h1>Welcome</h1>
+  <p>Select any experiment</p>
+</div>
 
-  <div id="home" class="page active">
-    <h1>Welcome</h1>
-    <p>Select any experiment from the menu.</p>
-  </div>
+<!-- E-COMMERCE -->
+<div id="ecommerce" class="page">
+  <h1>E-Commerce</h1>
+  <p>Sample product listing page</p>
+</div>
 
-  <div id="ecommerce" class="page">
-    <!-- 🔽 PASTE body of E-Commerce.html -->
-  </div>
+<!-- REGISTRATION -->
+<div id="registration" class="page">
+  <h1>Registration Form</h1>
+  <form>
+    Name: <input type="text"><br>
+    Email: <input type="email"><br>
+    Password: <input type="password"><br>
+    <button>Submit</button>
+  </form>
+</div>
 
-  <div id="registration" class="page">
-    <!-- 🔽 PASTE body of Registration form ex.html -->
-  </div>
+<!-- TIMETABLE -->
+<div id="timetable" class="page">
+  <h1>Time Table</h1>
+  <table>
+    <tr><th>Day</th><th>Subject</th></tr>
+    <tr><td>Mon</td><td>Math</td></tr>
+    <tr><td>Tue</td><td>CS</td></tr>
+  </table>
+</div>
 
-  <div id="timetable" class="page">
-    <!-- 🔽 PASTE body of Time table.html -->
-  </div>
+<!-- ADD CUSTOMER -->
+<div id="addcustomer" class="page">
+  <h1>Add Customer</h1>
+  <form>
+    Name: <input type="text"><br>
+    Phone: <input type="text"><br>
+    <button>Add</button>
+  </form>
+</div>
 
-  <div id="addcustomer" class="page">
-    <!-- 🔽 PASTE body of add_customer.html -->
-  </div>
+<!-- ADD VEHICLE -->
+<div id="addvehicle" class="page">
+  <h1>Add Vehicle</h1>
+  <form>
+    Model: <input type="text"><br>
+    Number: <input type="text"><br>
+    <button>Add</button>
+  </form>
+</div>
 
-  <div id="addvehicle" class="page">
-    <!-- 🔽 PASTE body of add_vehicle.html -->
-  </div>
+<!-- BILLING -->
+<div id="billing" class="page">
+  <h1>Billing</h1>
+  <form>
+    Amount: <input type="number"><br>
+    <button>Generate Bill</button>
+  </form>
+</div>
 
-  <div id="billing" class="page">
-    <!-- 🔽 PASTE body of billing.html -->
-  </div>
+<!-- CONTACT -->
+<div id="contact" class="page">
+  <h1>Contact</h1>
+  <p>Email: example@gmail.com</p>
+</div>
 
-  <div id="contact" class="page">
-    <!-- 🔽 PASTE body of contact.html -->
-  </div>
+<!-- SERVICE BOOKING -->
+<div id="servicebooking" class="page">
+  <h1>Service Booking</h1>
+  <form>
+    Vehicle: <input type="text"><br>
+    Date: <input type="date"><br>
+    <button>Book</button>
+  </form>
+</div>
 
-  <div id="servicebooking" class="page">
-    <!-- 🔽 PASTE body of service_booking.html -->
-  </div>
+<!-- SERVICE HISTORY -->
+<div id="servicehistory" class="page">
+  <h1>Service History</h1>
+  <table>
+    <tr><th>Vehicle</th><th>Date</th></tr>
+    <tr><td>Car</td><td>01-01-2026</td></tr>
+  </table>
+</div>
 
-  <div id="servicehistory" class="page">
-    <!-- 🔽 PASTE body of service_history.html -->
-  </div>
+<!-- TABLE -->
+<div id="table" class="page">
+  <h1>Sample Table</h1>
+  <table>
+    <tr><th>Name</th><th>Age</th></tr>
+    <tr><td>Moin</td><td>20</td></tr>
+  </table>
+</div>
 
-  <div id="table" class="page">
-    <!-- 🔽 PASTE body of table.html -->
-  </div>
+<!-- PROGRAM 01 -->
+<div id="program1" class="page">
+  <h1>Program 01</h1>
+  <p>Basic HTML program</p>
+</div>
 
-  <div id="program1" class="page">
-    <!-- 🔽 PASTE body of program01.html -->
-  </div>
-
-  <div id="program5" class="page">
-    <!-- 🔽 PASTE body of program 05.html -->
-  </div>
-
+<!-- PROGRAM 05 -->
+<div id="program5" class="page">
+  <h1>Program 05</h1>
+  <p>Another experiment</p>
 </div>
 
 <script>
-function showPage(id) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.getElementById(id).classList.add('active');
-  window.scrollTo(0,0);
 }
 </script>
 
